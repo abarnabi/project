@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Help - Care Connect</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar sticky-navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <i class="fas fa-heart"></i>
+                <span>Care Connect</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="emergency.html" class="nav-link active emergency-link">Emergency</a>
+            </div>
+            <div class="nav-icons">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Emergency Header -->
+    <section class="emergency-header">
+        <h1>Emergency Assistance</h1>
+        <p>Complete this form to get immediate emergency help</p>
+    </section>
+
+    <!-- Emergency Request Form -->
+    <section class="emergency-form-section">
+        <div class="emergency-container">
+            <!-- Quick SOS Button -->
+            <div class="sos-quick">
+                <button id="sosButton" class="sos-button">
+                    <i class="fas fa-siren"></i>
+                    <span>SOS ALERT</span>
+                </button>
+                <p>Press for immediate emergency dispatch</p>
+            </div>
+
+            <!-- Form -->
+            <div class="emergency-form-container glass-effect">
+                <h2>Emergency Request Form</h2>
+                
+                <form id="emergencyForm" class="emergency-form">
+                    <!-- Patient Name -->
+                    <div class="form-group">
+                        <label for="patientName" class="form-label">
+                            <i class="fas fa-user"></i> Patient Name *
+                        </label>
+                        <input 
+                            type="text" 
+                            id="patientName" 
+                            class="form-input" 
+                            placeholder="Enter full name" 
+                            required
+                        >
+                    </div>
+
+                    <!-- Age -->
+                    <div class="form-group">
+                        <label for="patientAge" class="form-label">
+                            <i class="fas fa-calendar"></i> Age *
+                        </label>
+                        <input 
+                            type="number" 
+                            id="patientAge" 
+                            class="form-input" 
+                            placeholder="Enter age" 
+                            required
+                        >
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div class="form-group">
+                        <label for="phoneNumber" class="form-label">
+                            <i class="fas fa-phone"></i> Phone Number *
+                        </label>
+                        <input 
+                            type="tel" 
+                            id="phoneNumber" 
+                            class="form-input" 
+                            placeholder="+1-800-CARE-911" 
+                            required
+                        >
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email" class="form-label">
+                            <i class="fas fa-envelope"></i> Email
+                        </label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            class="form-input" 
+                            placeholder="your.email@example.com"
+                        >
+                    </div>
+
+                    <!-- Emergency Type -->
+                    <div class="form-group">
+                        <label for="emergencyType" class="form-label">
+                            <i class="fas fa-exclamation-triangle"></i> Emergency Type *
+                        </label>
+                        <select id="emergencyType" class="form-input" required>
+                            <option value="">Select Emergency Type</option>
+                            <option value="accident">Accident/Trauma</option>
+                            <option value="chest">Chest Pain / Heart Attack</option>
+                            <option value="stroke">Stroke/Brain Issue</option>
+                            <option value="breathing">Breathing Problem</option>
+                            <option value="bleeding">Severe Bleeding</option>
+                            <option value="poisoning">Poisoning/Overdose</option>
+                            <option value="allergic">Allergic Reaction</option>
+                            <option value="labor">Labor/Pregnancy</option>
+                            <option value="unconscious">Unconscious/Unresponsive</option>
+                            <option value="other">Other Emergency</option>
+                        </select>
+                    </div>
+
+                    <!-- Symptoms -->
+                    <div class="form-group">
+                        <label for="symptoms" class="form-label">
+                            <i class="fas fa-stethoscope"></i> Describe Symptoms/Situation *
+                        </label>
+                        <textarea 
+                            id="symptoms" 
+                            class="form-input form-textarea" 
+                            placeholder="Describe the emergency situation and symptoms" 
+                            rows="4"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <!-- Location -->
+                    <div class="form-group">
+                        <label for="location" class="form-label">
+                            <i class="fas fa-map-marker-alt"></i> Live Location *
+                        </label>
+                        <div class="location-input-group">
+                            <input 
+                                type="text" 
+                                id="location" 
+                                class="form-input" 
+                                placeholder="Click button to get current location" 
+                                readonly
+                            >
+                            <button 
+                                type="button" 
+                                id="getLocationBtn" 
+                                class="btn btn-small"
+                                onclick="getLocation()"
+                            >
+                                <i class="fas fa-location-dot"></i> Get Location
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Medical History -->
+                    <div class="form-group">
+                        <label for="medicalHistory" class="form-label">
+                            <i class="fas fa-notes-medical"></i> Medical History (if any)
+                        </label>
+                        <textarea 
+                            id="medicalHistory" 
+                            class="form-input form-textarea" 
+                            placeholder="Any allergies, medications, chronic conditions..." 
+                            rows="3"
+                        ></textarea>
+                    </div>
+
+                    <!-- Emergency Contact -->
+                    <div class="form-group">
+                        <label for="emergencyContact" class="form-label">
+                            <i class="fas fa-user-friends"></i> Emergency Contact Name
+                        </label>
+                        <input 
+                            type="text" 
+                            id="emergencyContact" 
+                            class="form-input" 
+                            placeholder="Relative/Friend name"
+                        >
+                    </div>
+
+                    <!-- Emergency Contact Phone -->
+                    <div class="form-group">
+                        <label for="emergencyContactPhone" class="form-label">
+                            <i class="fas fa-phone"></i> Emergency Contact Phone
+                        </label>
+                        <input 
+                            type="tel" 
+                            id="emergencyContactPhone" 
+                            class="form-input" 
+                            placeholder="+1-XXX-XXX-XXXX"
+                        >
+                    </div>
+
+                    <!-- Checkbox -->
+                    <div class="form-checkbox">
+                        <input 
+                            type="checkbox" 
+                            id="consent" 
+                            required
+                        >
+                        <label for="consent">
+                            I authorize Care Connect to use my information for emergency medical purposes
+                        </label>
+                    </div>
+
+                    <!-- Submit Buttons -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            <i class="fas fa-paper-plane"></i> Request Emergency Help
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Emergency Hotline -->
+            <div class="emergency-hotline glass-effect">
+                <h3>Direct Emergency Hotlines</h3>
+                <div class="hotline-numbers">
+                    <div class="hotline-item">
+                        <span>Main Emergency</span>
+                        <a href="tel:+1-800-2273-911" class="hotline-number">
+                            <i class="fas fa-phone"></i> +1-800-2273-911
+                        </a>
+                    </div>
+                    <div class="hotline-item">
+                        <span>Ambulance</span>
+                        <a href="tel:+1-800-2273-911" class="hotline-number">
+                            <i class="fas fa-ambulance"></i> +1-800-2273-911
+                        </a>
+                    </div>
+                    <div class="hotline-item">
+                        <span>Doctor Consultation</span>
+                        <a href="tel:+1-800-2273-911" class="hotline-number">
+                            <i class="fas fa-stethoscope"></i> +1-800-2273-911
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Tips -->
+    <section class="emergency-tips">
+        <h2>Emergency Do's and Don'ts</h2>
+        <div class="tips-grid">
+            <div class="tips-card glass-effect do-card">
+                <h3><i class="fas fa-check-circle"></i> DO's</h3>
+                <ul>
+                    <li>Stay calm and provide accurate information</li>
+                    <li>Follow instructions from emergency operators</li>
+                    <li>Note down the case reference number</li>
+                    <li>Stay on the phone until help arrives</li>
+                    <li>Provide clear location details</li>
+                </ul>
+            </div>
+            <div class="tips-card glass-effect dont-card">
+                <h3><i class="fas fa-times-circle"></i> DON'Ts</h3>
+                <ul>
+                    <li>Don't panic or hang up</li>
+                    <li>Don't move the injured person unnecessarily</li>
+                    <li>Don't give false information</li>
+                    <li>Don't refuse medical assistance</li>
+                    <li>Don't leave the patient unattended</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Care Connect</h4>
+                <p>Your trusted emergency healthcare partner available 24/7</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="emergency.html">Emergency Help</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Emergency Contacts</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +1-800-CARE-911</li>
+                    <li><i class="fas fa-envelope"></i> emergency@careconnect.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 24/7 Available</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Care Connect. All rights reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <!-- Emergency Alert Modal -->
+    <div id="emergencyModal" class="modal">
+        <div class="modal-content emergency-alert">
+            <button class="close-modal" onclick="closeEmergencyModal()">&times;</button>
+            <div class="alert-header">
+                <i class="fas fa-siren"></i>
+                <h2>EMERGENCY SOS ACTIVATED</h2>
+            </div>
+            <div class="alert-body">
+                <p class="alert-message">Dispatching emergency services to your location...</p>
+                <div class="alert-countdown">
+                    <span>Ambulance arriving in: </span>
+                    <span id="countdown">8</span> minutes
+                </div>
+            </div>
+            <div class="alert-footer">
+                <button class="btn btn-danger" onclick="cancelSOS()">
+                    <i class="fas fa-times"></i> Cancel SOS
+                </button>
+                <button class="btn btn-primary" onclick="callOperator()">
+                    <i class="fas fa-phone"></i> Call Operator
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

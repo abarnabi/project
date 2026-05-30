@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Connect - Emergency Health Care Support</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar sticky-navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <i class="fas fa-heart"></i>
+                <span>Care Connect</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="emergency.html" class="nav-link emergency-link">Emergency</a>
+            </div>
+            <div class="nav-icons">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Emergency Healthcare at Your Fingertips</h1>
+            <p class="hero-subtitle">Fast, reliable, and professional emergency medical support available 24/7</p>
+            <div class="hero-buttons">
+                <a href="emergency.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-phone-volume"></i> Emergency Help Now
+                </a>
+                <a href="services.html" class="btn btn-secondary btn-lg">
+                    <i class="fas fa-arrow-right"></i> Explore Services
+                </a>
+            </div>
+        </div>
+        <div class="hero-illustration">
+            <div class="illustration-box">
+                <i class="fas fa-ambulance"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="stats-container">
+            <div class="stat-card glass-effect">
+                <div class="stat-number" data-target="50000">0</div>
+                <div class="stat-label">Lives Saved</div>
+            </div>
+            <div class="stat-card glass-effect">
+                <div class="stat-number" data-target="24">0</div>
+                <div class="stat-label">Hours Service</div>
+            </div>
+            <div class="stat-card glass-effect">
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-label">Hospitals</div>
+            </div>
+            <div class="stat-card glass-effect">
+                <div class="stat-number" data-target="99.8">0</div>
+                <div class="stat-label">% Success Rate</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Access Emergency Cards -->
+    <section class="quick-access">
+        <h2>Quick Emergency Access</h2>
+        <div class="emergency-cards">
+            <div class="emergency-card glass-effect">
+                <div class="card-icon ambulance-icon">
+                    <i class="fas fa-ambulance"></i>
+                </div>
+                <h3>Call Ambulance</h3>
+                <p>Immediate ambulance dispatch to your location</p>
+                <button class="btn btn-small">Request Now</button>
+            </div>
+            <div class="emergency-card glass-effect">
+                <div class="card-icon doctor-icon">
+                    <i class="fas fa-stethoscope"></i>
+                </div>
+                <h3>Talk to Doctor</h3>
+                <p>Instant consultation with experienced doctors</p>
+                <button class="btn btn-small">Consult Now</button>
+            </div>
+            <div class="emergency-card glass-effect">
+                <div class="card-icon hospital-icon">
+                    <i class="fas fa-hospital"></i>
+                </div>
+                <h3>Find Hospital</h3>
+                <p>Locate nearest hospital with available beds</p>
+                <button class="btn btn-small">Find Now</button>
+            </div>
+            <div class="emergency-card glass-effect">
+                <div class="card-icon pharmacy-icon">
+                    <i class="fas fa-pills"></i>
+                </div>
+                <h3>Pharmacy Support</h3>
+                <p>Emergency medicine delivery to your location</p>
+                <button class="btn btn-small">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <h2>What Our Patients Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card glass-effect">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Care Connect saved my father's life. The ambulance arrived in just 5 minutes. Highly recommended!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">RJ</div>
+                    <div>
+                        <div class="author-name">Rajesh Joshi</div>
+                        <div class="author-title">Mumbai, India</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card glass-effect">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"The 24/7 doctor consultation is amazing. Had a health issue and got instant advice. Thank you!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">PS</div>
+                    <div>
+                        <div class="author-name">Priya Singh</div>
+                        <div class="author-title">Delhi, India</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card glass-effect">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Best emergency healthcare service I've used. Professional, quick, and reliable. Highly satisfied!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">AK</div>
+                    <div>
+                        <div class="author-name">Amit Kumar</div>
+                        <div class="author-title">Bangalore, India</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>How quickly can ambulance reach my location?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Our ambulances are stationed strategically across the city and typically reach within 5-10 minutes of your call, depending on traffic conditions and distance.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is Care Connect available 24/7?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, Care Connect operates 24 hours a day, 7 days a week, 365 days a year. You can reach us anytime for any emergency health situation.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>What payment methods do you accept?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>We accept all major payment methods including credit cards, debit cards, digital wallets, and insurance coverage for emergency services.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Can I schedule an appointment with doctors?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, you can schedule appointments for non-emergency consultations through our app or website. Emergency cases are handled immediately.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is my medical data secure?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolutely. We use military-grade encryption and comply with all healthcare data protection regulations to keep your information secure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Care Connect</h4>
+                <p>Your trusted emergency healthcare partner available 24/7</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="emergency.html">Emergency Help</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Emergency Contacts</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +1-800-CARE-911</li>
+                    <li><i class="fas fa-envelope"></i> emergency@careconnect.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 24/7 Available</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Care Connect. All rights reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
